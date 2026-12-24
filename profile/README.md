@@ -33,10 +33,10 @@ When we don't know something, the page leaves it out or tells you who to ask.
 
 ## <img src="img/sun.svg" width="26" alt=""> A Few Things the Data Shows
 
-- <img src="img/cal.svg" width="18" alt=""> July is the best month overall, but only 53% of campgrounds are comfortable even then.
-- <img src="img/peak.svg" width="18" alt=""> Above 9,000 feet, a typical July high is 72 degrees. Under 1,000 feet it's 86.
-- <img src="img/moon.svg" width="18" alt=""> 44% of campgrounds get our top score for dark skies.
-- <img src="img/tent.svg" width="18" alt=""> In January, just 144 of 7,114 campgrounds have comfortable camping weather.
+- <img src="img/cal.svg" width="18" alt=""> August is the best month overall, but only 53% of campgrounds are comfortable even then.
+- <img src="img/peak.svg" width="18" alt=""> Above 9,000 feet, a typical July high is 72 degrees. Under 1,000 feet it's 85.
+- <img src="img/moon.svg" width="18" alt=""> 41% of campgrounds get our top score for dark skies.
+- <img src="img/tent.svg" width="18" alt=""> In January, just 192 of 8,291 campgrounds have comfortable camping weather.
 
 ## <img src="img/cal.svg" width="26" alt=""> Planning a Trip?
 
